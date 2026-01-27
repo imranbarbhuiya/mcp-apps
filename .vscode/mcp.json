@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"ask-question-mcp": {
+			"type": "stdio",
+			"command": "node",
+			"args": ["${workspaceFolder}/dist/index.js"],
+			"dev": {
+				"watch": "src/**/*.ts"
+			}
+		}
+	}
+}
