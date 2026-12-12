@@ -19,7 +19,7 @@
 	"license": "MIT",
 	"dependencies": {
 		"@modelcontextprotocol/ext-apps": "^1.0.1",
-		"@modelcontextprotocol/sdk": "^1.12.1",
+		"@modelcontextprotocol/sdk": "^1.32.2",
 		"zod": "^3.24.1"
 	},
 	"devDependencies": {
@@ -28,5 +28,13 @@
 		"eslint-config-mahir": "^1.1.5",
 		"prettier": "^3.8.1",
 		"typescript": "^5.7.2"
+	},
+	"overrides": {
+		"@hono/node-server": "^1.19.10",
+		"body-parser": "^2.4.0",
+		"fast-uri": "^3.1.7",
+		"hono": "^4.12.25",
+		"path-to-regexp": "^8.4.0",
+		"proxy-addr": "^2.0.8"
 	}
 }
